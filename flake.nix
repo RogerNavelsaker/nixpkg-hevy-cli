@@ -18,10 +18,10 @@
             src = pkgs.fetchFromGitHub {
               owner = "RogerNavelsaker";
               repo = "hevy-cli";
-              rev = "9151a2066a4038e6500e287b2796c7d76dbf4370";
-              hash = "sha256-r6eQyRDYYZqYcicn2+cezxJ6p1lzAh1mqwFs+FIY+ys=";
+              rev = "12645a7273a5086adb9fba2f53f35429149535f3";
+              hash = "sha256-n4FfOhwwDOXVOrx/UmF3RM2HbcRMfGwJ0n4wJTQmedY=";
             };
-            cargoHash = "sha256-dF9KLvKHjoyOlxqnuSvYvJ6a46cw/eYSZptPMqjbyV8=";
+            cargoHash = "sha256-SwpMjQumjyTuGVQUTsPSTCALdFPWfJy7MBdBP8DyqHQ=";
             # aws-lc-sys (via rustls) must build bundled AWS-LC, not a system one.
             nativeBuildInputs = [ pkgs.cmake ];
             dontUseCmakeConfigure = true;
