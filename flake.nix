@@ -18,8 +18,8 @@
             src = pkgs.fetchFromGitHub {
               owner = "RogerNavelsaker";
               repo = "hevy-cli";
-              rev = "deb7dd0ee8f31402cdfeb0d14f76b24f17451944";
-              hash = "sha256-/oAr6WZDMiOYZ4qx4B0FejDRklxAKT9BLam54PitAqQ=";
+              rev = "ee97d6e59004fd9bf34fc7520074748b5fa3e561";
+              hash = "sha256-LSeHQYpExSZzpHI4oUC3sbVRh48UIDYQE79ukD14xGI=";
             };
             cargoHash = "sha256-SwpMjQumjyTuGVQUTsPSTCALdFPWfJy7MBdBP8DyqHQ=";
             # aws-lc-sys (via rustls) must build bundled AWS-LC, not a system one.
